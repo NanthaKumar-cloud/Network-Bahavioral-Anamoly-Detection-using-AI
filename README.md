@@ -49,7 +49,7 @@ The solution is designed for security experimentation, SOC-style triage workflow
 
 - **Python**: `pandas`, `scikit-learn`, `joblib`
 - **Backend Serving**: built-in Python HTTP server
-- **Frontend**: React + Vite + Recharts
+- **Frontend**: React
 - **Optional AI Explanation**: Google Gemini (`google-generativeai`)
 - **Capture Tooling (optional)**: `kismet`, `tshark`, `tmux`, `aircrack-ng`
 
